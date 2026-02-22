@@ -1,0 +1,193 @@
+* {
+  box-sizing: border-box;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+.container {
+  width: 1670px;
+  margin: 0 auto;
+  padding: 0 15px;
+  /* outline: solid red; */
+}
+
+/* ХЕДЕР */
+.header {
+  background-color: #121212;
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+.header-list {
+  display: flex;
+  gap: 100px;
+}
+.header-link {
+  font-family: "Oswald", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #fff;
+}
+.header-link:hover {
+  color: #b2ffa6;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 346px;
+}
+.hero-title {
+  font-family: "Raleway", sans-serif;
+  font-weight: 400;
+  font-size: 64px;
+}
+.hero-title > span {
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+.hero-btn {
+  padding: 15px 80px;
+  border: none;
+  background-color: #b2ffa6;
+  font-family: "Oswald", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  letter-spacing: 6%;
+}
+.about-btn {
+  background-color: #b2ffa6;
+  padding: 15px 80px;
+  border: none;
+  font-family: "Oswald", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  letter-spacing: 6%;
+}
+.about-text {
+  font-family: "Raleway", sans-serif;
+  font-size: 40px;
+  font-weight: 400;
+  margin-bottom: 60px;
+  line-height: 1.2;
+  letter-spacing: 0%;
+}
+.about-title {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-bottom: 30px;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 70px;
+}
+
+/* СЕКЦІЯ FETURES */
+.fetures {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.fetures-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 100px;
+}
+.fetures-item {
+  width: 404px;
+  display: flex;
+}
+.fetures-item > img {
+  display: block;
+  width: 50px;
+  height: 50px;
+  margin-right: 28px;
+}
+.fetures-item h3 {
+  font-family: "Raleway", sans-serif;
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+.fetures-item p {
+  font-family: "Raleway", sans-serif;
+  font-size: 24px;
+}
+
+/* СЕКЦІЯ SERVICES */
+.services {
+  text-align: center;
+  background-color: #efefef;
+  padding: 60px 0;
+}
+.services-list{
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+.services-title{
+font-family: "Raleway", sans-serif;
+margin-bottom: 40px;
+font-size: 40px;
+}
+.services-text{
+  margin-bottom: 56px;
+  font-size: 32px;
+  font-family: "Raleway", sans-serif;
+}
+.services-list h3{
+font-family: "Raleway", sans-serif;
+font-size: 24px;
+font-weight: 600;
+text-align: left;
+margin-top: 25px;
+margin-bottom: 80px;
+}
+.services-btn{
+  border: 1px solid #B2FFA6;
+border-width: 3px;
+padding-top: 15px;
+padding-right: 80px;
+padding-bottom: 15px;
+padding-left: 80px;
+gap: 10px;
+font-family: "Oswald";
+font-weight: 400;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 6%;
+
+}
+
+.footer {
+  background-color: #121212;
+  color: #fff;
+  font-family: "Raleway", sans-serif;
+  font-size: 24px;
+  padding: 36px 0;
+}
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+footer a {
+  color: #fff;
+  font-size: 40px;
+  font-family: "Raleway", sans-serif;
+  display: flex;
+  align-items: center;
+}
+.footer-span2 {
+  font-weight: 700;
+}
